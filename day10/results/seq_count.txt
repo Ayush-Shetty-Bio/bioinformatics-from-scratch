@@ -1,0 +1,2 @@
+Total FASTA records:
+3
